@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-alabaster: #FAF9F6;
+  --surface-white: #FFFFFF;
+  --brand-primary: #134E4A;
+  --brand-deep: #0F3D3E;
+  --brand-champagne: #C6A984;
+  --text-charcoal: #1E293B;
+  --text-slate: #64748B;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-alabaster);
+  color: var(--text-charcoal);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(198, 169, 132, 0.28);
+  color: #0F3D3E;
+}
+
+/* Focus-visible accessible ring across interactive elements */
+:focus-visible {
+  outline: 2px solid #134E4A;
+  outline-offset: 3px;
+}
+
+.glass-nav {
+  background: rgba(250, 249, 246, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
